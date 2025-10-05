@@ -292,7 +292,7 @@ mode "$mode_peripherals" {
     bindsym Return mode "default"
 
     bindsym b exec blueman-manager, mode "default"
-    bindsym v exec arandr, mode "default"
+    bindsym v exec wdisplays, mode "default"
     bindsym s exec pavucontrol, mode "default"
 }
 bindsym $mod+P mode "$mode_peripherals"
