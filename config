@@ -115,10 +115,10 @@ bindsym XF86AudioPrev exec playerctl previous
 # System buttons
 # note: does not work on Oryx Pro hardware, use tray indicator-brightness instead
 # note: XF86MonBrightness* does not seem to work on Lemur Pro keyboard
-bindsym XF86MonBrightnessUp exec /usr/bin/systemctl start xbacklight@up
-bindsym XF86MonBrightnessDown exec /usr/bin/systemctl start xbacklight@down
-bindsym $mod+F8 exec /usr/bin/systemctl start xbacklight@up
-bindsym $mod+F9 exec /usr/bin/systemctl start xbacklight@down
+bindsym XF86MonBrightnessUp exec --no-startup-id $HOME/.config/sway/backlight.sh up
+bindsym XF86MonBrightnessDown exec --no-startup-id $HOME/.config/sway/backlight.sh down
+bindsym $mod+F8 exec --no-startup-id $HOME/.config/sway/backlight.sh up
+bindsym $mod+F9 exec --no-startup-id $HOME/.config/sway/backlight.sh down
 
 #bindsym XF86TouchpadToggle exec /some/path/toggletouchpad.sh
 # note: XF86Display does not seem to work on Lemur Pro keyboard
